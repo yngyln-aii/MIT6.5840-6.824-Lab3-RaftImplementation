@@ -1,0 +1,60 @@
+# 编译生成的文件
+*.exe
+*.so
+*.dll
+*.test
+*.out
+diskvd
+mrcoordinator
+mrsequential
+mrworker
+*.tar.gz
+
+# 测试输出文件
+src/main/mr-out-*
+src/main/diff.out
+mrtmp.*
+mrtmp/
+
+# 测试数据文件（太大，包含版权信息）
+src/main/pg-*.txt
+src/main/psg*.txt
+src/main/824-mrinput-*.txt
+src/main/5840-mrinput-*.txt
+
+# 临时文件
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.vscode/
+.idea/
+*.code-workspace
+
+# API 密钥（敏感信息）
+api.key
+.api.key.trimmed
+6.5840/api.key
+
+# Go 相关
+vendor/
+*.mod.bak
+
+# Python 相关
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# 日志文件
+*.log
+
+# 工具脚本
+update_timestamps.ps1
